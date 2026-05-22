@@ -132,3 +132,4 @@ python inference.py --checkpoint checkpoints/fusion_best.pt --input ./test_faces
 - **GAN Discriminator** (64-dim base, 256-dim output) is pre-trained adversarially to detect synthesis artefacts, then its backbone is frozen/fine-tuned in the fusion model.
 - **Concatenation** of both 768 + 256 = 1024-dim feature vectors feeds a 4-layer MLP fusion head.
 - **Image normalization**: inputs to the model should be in `[0, 1]`; the fusion model handles the `[-1, 1]` conversion needed by the GAN backbone internally.
+# Deepfake
